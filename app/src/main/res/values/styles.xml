@@ -1,0 +1,5 @@
+<resources>
+    <style name="Home" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/home_bg</item>
+    </style>
+</resources>

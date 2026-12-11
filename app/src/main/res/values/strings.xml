@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Simple Launcher</string>
+    <string name="key_service_description">Makes the remote\'s YouTube button open your TV app. It looks at that one button only.</string>
+</resources>
