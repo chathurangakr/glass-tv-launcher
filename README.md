@@ -66,6 +66,27 @@ You need a computer with `adb`, and **USB debugging** (or Wireless debugging)
 switched on in the TV device's Developer options.
 
 <details open>
+<summary><b>Install the ready-made APK</b></summary>
+
+1. Download `simple-launcher-1.0.0.apk` from the
+   [latest release](https://github.com/chathurangakr/glass-tv-launcher/releases/latest).
+2. Install it from your computer:
+
+```bash
+adb connect <device-ip>:5555
+adb install simple-launcher-1.0.0.apk
+```
+
+Simple Launcher now shows up as a normal app. Open it to look around before
+making it the home screen.
+
+The ready-made APK shows the weather for Colombo, Sri Lanka, and its TV button
+looks for an app that is not public. To set your own city and TV app, build it
+yourself; both are one-line changes (see [Customise](#customise)).
+
+</details>
+
+<details>
 <summary><b>Build it yourself</b></summary>
 
 Needs JDK 17 and the Android SDK (platform 34, build-tools 34).
@@ -80,8 +101,9 @@ adb connect <device-ip>:5555
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Simple Launcher now shows up as a normal app. Open it to look around before
-making it the home screen.
+To build a signed release APK instead, add `release.storeFile`,
+`release.storePassword`, `release.keyAlias` and `release.keyPassword` for your
+own keystore to `local.properties` and run `./gradlew assembleRelease`.
 
 </details>
 
@@ -258,7 +280,8 @@ Pick the app from the list that appears.
 <details>
 <summary><b>Is there an APK to download?</b></summary>
 
-Not yet. For now, build it with the commands under [Install](#install).
+Yes, on the [releases page](https://github.com/chathurangakr/glass-tv-launcher/releases/latest).
+Its weather city is fixed to Colombo; build from source to change it.
 
 </details>
 
