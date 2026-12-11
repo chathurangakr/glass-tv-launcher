@@ -1,0 +1,19 @@
+Simple Launcher
+
+The code is licensed under the MIT licence (see LICENSE).
+
+The wallpaper images in app/src/main/res/drawable-nodpi/ are not covered by the
+MIT licence. They come from the Ubuntu wallpaper collection and are licensed
+CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). They were
+cropped and resized to 1920 x 1080.
+
+  wall_morning.jpg  "Bluebells Suspended In Time" by mendhak
+  wall_evening.jpg  "Red Acer" by mendhak
+  wall_night.jpg    "Big Dipper" by mizuno-as
+  wall_late.jpg     "Winter Grand Triangle" by mizuno-as
+
+The screenshots in docs/screenshots/ show these images and are shared under
+the same CC BY-SA 4.0 licence.
+
+The icons in app/src/main/res/drawable/ic_*.xml are from Google's Material
+Icons, Apache License 2.0.

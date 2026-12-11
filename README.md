@@ -275,7 +275,8 @@ Not yet. For now, build it with the commands under [Install](#install).
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE). The wallpapers keep their own
-licence, CC BY-SA 4.0, as listed under Credits.
+The code is under the [MIT licence](LICENSE). The wallpapers, and the
+screenshots that show them, keep their own licence, CC BY-SA 4.0; see
+[NOTICE](NOTICE).
 
 <p align="right"><a href="#top">Back to top ↑</a></p>
