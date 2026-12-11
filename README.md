@@ -33,7 +33,7 @@ third-party libraries.
 | 🙈 **Hide apps** | Hide any app from the row. The list of hidden apps opens with a secret key sequence, so there is no button to find by accident. |
 | 🎛️ **Remote button remap** | Optional: make the remote's YouTube button open the app you choose. |
 | 🔒 **Private** | No ads, no analytics, no account. The only network request is the weather lookup. |
-| 🪶 **Small** | Plain Android views, no libraries. About 2.5 MB, most of it the four wallpapers. |
+| 🪶 **Small** | Plain Android views, no libraries. About 2.3 MB, most of it the four wallpapers. |
 
 ## Screenshots
 
